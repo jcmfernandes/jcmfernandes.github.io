@@ -2,11 +2,15 @@
 :root {
   --black: #000;
   --blue: #00a;
+  --green: #0a0;
   --cyan: #0aa;
   --gray: #555;
   --silver: #aaa;
   --bright-blue: #55f;
   --bright-cyan: #5ff;
+  --bright-red: #f55;
+  --bright-magenta: #f5f;
+  --yellow: #ff5;
   --white: #fff;
 }
 
@@ -166,10 +170,10 @@ header { text-align: center; }
   font-weight: 700;
 }
 .article .note::before { content: "NOTE"; }
-.article .tip::before { content: "TIP"; }
-.article .important::before { content: "IMPORTANT"; }
-.article .warning::before { content: "WARNING"; }
-.article .caution::before { content: "CAUTION"; }
+.article .tip::before { content: "TIP"; background: var(--green); }
+.article .important::before { content: "IMPORTANT"; background: var(--bright-magenta); }
+.article .warning::before { content: "WARNING"; background: var(--yellow); }
+.article .caution::before { content: "CAUTION"; background: var(--bright-red); }
 
 footer {
   max-width: 57rem;
