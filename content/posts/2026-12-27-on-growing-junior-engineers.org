@@ -1,0 +1,44 @@
+#+TITLE: on growing junior engineers
+#+DATE: 2026-12-27
+#+FILETAGS: :sweng:
+#+OPTIONS: toc:nil
+
+AI is making working software a weaker sign that its author understands it. Meanwhile, the pressure to ship leaves
+junior engineers much less time to build that understanding.
+
+My friend [[https://ivoanjo.me][Ivo Anjo]] and I have been talking about how junior engineers are going to grow. I don't mean getting their
+first pull requests merged; that part may be easier than ever. I mean what happens /after/ they are merged. What did they
+learn from the process? And how would anyone tell?
+
+Building software now has a lot in common with building physical things, like bridges and houses. Engineers don't build
+them; construction workers do. But engineers still sign off on the work they supervise, and they bear the ultimate
+responsibility for it. In software, AI is now the construction crew, and the engineer still signs. That signature is
+only worth the understanding behind it.
+
+A finished bridge or house is only part of the outcome. Making sure it stays up for decades matters just as much:
+through heavy traffic, through natural disasters, and on days when absolutely nothing happens. Looking at an empty
+bridge on a sunny day tells you remarkably little about whether it will still be standing in thirty years, or even later
+that day.
+
+#+begin_caution
+Amateurish software engineering leaders don't grasp (or worse, actively ignore) the difference between the cost of
+building software and the cost of maintaining it.
+#+end_caution
+
+Say you're a junior engineer looking at a piece of software that works, and you don't quite understand why. Your manager
+has even told you to take your time and dig into the details. Great. Except the person next to you has already shipped
+their thing and started on the next one. Your colleagues are just spitting bars, one pull request after another. How
+much is that permission worth by Thursday afternoon, when someone asks everyone what they got done this week?
+
+This is why management matters so much here. Managers set the pace, even when they think they're leaving it up to you.
+Like universities with the work their students hand in, they have a problem: if what gets noticed is delivered software,
+and you no longer need to understand software to deliver it, then delivery stops telling your manager what it used to.
+
+The classic test for whether someone has built a mental model is their ability to explain it clearly. The test is cheap.
+Building the model is not. You need to get into the details of something, spend time with it, get things wrong, and
+eventually understand why you got them wrong. The speed at which I've been able to do that throughout my career is
+utterly incompatible with the speed at which I can deliver software today. It's a /little/ bit scary.
+
+So maybe a manager's first move is to sit down with that engineer on any given Thursday and ask: /what did you think was
+happening, and what changed your mind?/ And then treat the afternoon it took to find out as part of the job. Because it
+is.
